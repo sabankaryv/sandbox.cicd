@@ -1,3 +1,40 @@
+"""
+1.Craete()
+    employee1=Employee.objects.create(name="TATA",city="Pune")
+
+2.save()
+    employee2=Employee(name="TATA",chassis_num="MAT565467")
+    employee2.save()
+
+3.get_or_create()
+    employee3,result=Employee.objects.get_or_create(name="TATA",city="Pune")
+
+employees=[Employee(name="TATA",city="Pune"),Employee(name="TECHNOLOGIES",city="Pune")]
+
+4.bulk_create()
+    Employee.objects.bulk_create(employees)
+
+"""
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 import os
 import sys
 import django

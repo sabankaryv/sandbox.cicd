@@ -21,10 +21,11 @@ print(numbers[1:4])
 # 2. ADD ELEMENTS
 # ============================================================
 
-numbers = [10, 20, 30]
+numbers = [10, 20, 30,True,False,2+3j]
 
 numbers.append(40)
 print(numbers)
+
 
 numbers.insert(1, 15)
 print(numbers)

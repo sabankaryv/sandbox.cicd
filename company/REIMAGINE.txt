@@ -1,0 +1,789 @@
+# PYTHON
+1.Features
+SFPDIHEER
+
+simple,Freeware and Open Source,Platform Independent,Dynamically Typed,Interpreted,High Level Language,Extensible,Embedded
+
+Simple: Rich APIs, automatic memory management and readable syntax make coding easier and faster.
+Freeware: Free to download and use.
+Open Source: Source code is publicly available under an open-source-compatible license.
+Interpreted: Source → Compiler → Bytecode (.pyc) → PVM executes it → Output.
+Platform Independent: Runs on Windows, Linux and macOS with a compatible interpreter.
+Dynamically Typed: No type declaration needed; the type is inferred from the value at runtime.
+High-Level: Readable syntax and built-in abstractions hide hardware details.
+Extensible: Reuses code written in C/C++ through extension modules.
+Embeddable: The interpreter can be embedded inside applications written in other languages.
+Robust: Handles errors with try, except, else, finally, preventing unexpected termination.
+
+2.DataType: FSLSDN
+
+Category	Data Types
+Fundamental	int, float, bool, complex
+Sequence	str, bytes, bytearray, range
+List	list, tuple
+Set	set, frozenset
+Dict	dict
+None	NoneType
+A. Fundamental
+int: Positive and negative integers, including zero.
+float: Floating-point values, including decimals and scientific notation (4e2 → 400.0).
+bool: True / False; subclass of int (True + True → 2).
+complex: Numbers in the form a + bj (real + imaginary), using j as the imaginary unit.
+B. Sequence
+
+Ordered data, accessed with indexing and slicing.
+
+str: Text as a sequence of Unicode characters.
+bytes: Immutable sequence of byte values 0 to 255, used for binary data, encoded text and file/network operations.
+bytearray: Mutable sequence of byte values 0 to 255.
+range: Immutable sequence of integers, commonly used in loops.
+C. List Category (OMDID)
+==> List []: Ordered, mutable collection storing multiple values in a single variable.
+Ordered, Mutable, Indexed, allows Duplicates, Heterogeneous.
+
+Category	Method	        One-liner
+Adding	    append()	    Adds one element at the end
+Adding	    insert()	    Adds an element at a specific index
+Adding	    extend()	    Adds multiple elements from an iterable
+Removing	remove()	    Removes the first matching value
+Removing	pop()	        Removes and returns the last element
+Removing	pop(index)	    Removes and returns the element at the given index
+Removing	clear()	        Removes all elements
+Ordering	sort()	        Sorts ascending by default
+Ordering	reverse()	    Reverses the list order
+Searching	count()	        Counts occurrences of a value
+Searching	index()	        Returns the index of the first match
+
+Built-in functions (LMMSSLAA):
+len() number of elements · max() maximum · min() minimum · sum() sum · sorted() new sorted list · list() creates a list · any() True if at least one is truthy · all() True if all are truthy
+
+==> Tuple (): Ordered, immutable collection; keeps insertion order, supports indexing, allows duplicates and heterogeneous types, cannot be modified after creation.
+count() counts occurrences · index() returns the first match's index
+D. Set {} (4iSIDU)
+
+Unordered, unindexed, mutable collection of unique, hashable elements; duplicates are removed automatically.
+
+Category	    Method                      One-liner
+Adding	        add()	                    Adds a single element
+Adding	        update()	                Adds multiple elements
+Removing	    remove()	                Removes an element; raises KeyError if not found
+Removing	    discard()	                Removes an element; no error if not found
+Removing	    pop()	                    Removes and returns an arbitrary element
+Removing	    clear()	                    Removes all elements
+Set Ops	        union() / |	                Combines both sets
+Set Ops	        intersection() / &	        Common elements
+Set Ops	        difference() / -	        Elements in the first set only
+Set Ops	        symmetric_difference() / ^	Non-common elements
+Checking	    issubset()	                All elements exist in another set
+Checking	    issuperset()	            Another set is a subset
+Checking	    isdisjoint()	            No common elements
+E. FrozenSet frozenset([1, 2, 3])
+Immutable version of a set with unique elements.
+Supports non-mutating operations (union, intersection, difference, symmetric_difference).
+Mutating methods (add, remove, discard, pop, clear, update) raise AttributeError.
+F. Dict {}
+
+Ordered (Python 3.7+), mutable collection of key-value pairs with unique keys and key-based access.
+
+Category	Method	                One-liner
+Accessing	get()	                Returns a key's value without error if missing
+Accessing	keys()	                All keys
+Accessing	values()	            All values
+Accessing	items()	                All key-value pairs
+Updating	update()	            Adds or updates multiple key-value pairs
+Updating	setdefault()	        Returns the value if the key exists, otherwise inserts it with a default
+Removing	pop()	                Removes a specified key and returns its value
+Removing	popitem()	            Removes and returns the last inserted pair
+Removing	clear()	                Removes all elements
+Creating	fromkeys()	            New dict from given keys and a default value
+G. NoneType
+
+None is a special object representing the absence of a value (<class 'NoneType'>).
+
+Value	Meaning	Type
+None	No value	NoneType
+0	Numeric zero	int
+False	Boolean false	bool
+""	Empty string	str
+[]	Empty list	list
+{}	Empty dictionary	dict
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#DJANGO
+1.from django.db import models
+2.create,save,get_or_create,bulk_create
+3.All Good Friends Eat Vegetables Very Often During Festivals Lunch Evening Coffee Broccoli
+4.save,update,update_or_create,bulk_update
+5.delete
+6.forward,reverse
+7.LOOKUP
+8.Q Objects with AND OR NOT
+9.SELECT_RELATED
+10.prefetch_related
+11.Serializer ==>   rest_framework import serializers
+                    from .models import Employee
+12.Rest Framework
+    from rest_framework.decorators import api_view
+    from rest_framework.views import APIView
+    from rest_framework.response import Response
+    from rest_framework import status
+    1.Function Based API View()
+    2.Class-Based View (APIView)
+
+13.STATUS CODES
+2XX==>OK,CAN==>OK,Created,Accepted,No Content
+4XX==>BUFN ==>Bad Request,UnAuthorized,Forbidden,Not Found
+5XX==>IBSG ==>Internal server error,Bad Gateway,service unavailable,Gateway Timeout
+
+==> 1.from django.db import models
+class Employee(models.Model):
+    name = models.CharField(max_length=100)
+    email = models.EmailField(unique=True)
+    age = models.IntegerField(null=True, blank=True)
+    salary = models.DecimalField(max_digits=10, decimal_places=2)
+    is_active = models.BooleanField(default=True)
+    joined_on = models.DateField(auto_now_add=True)
+
+    class Meta:
+        db_table = "employees"
+        ordering = ["-joined_on"]
+        verbose_name_plural = "Employees"
+        indexes = [models.Index(fields=["is_active"])]
+
+    def __str__(self):
+        return self.name
+2. Meta: inner class for model-level settings (not a field).
+class Meta:
+    db_table = "employees"        # custom table name
+    ordering = ["-joined_on"]     # default ordering
+    verbose_name_plural = "Employees"
+    unique_together = ["name", "email"]
+    indexes = [models.Index(fields=["email"])]
+3. __str__: what the object looks like as text (admin, shell, debugging).
+def __str__(self):
+    return self.name
+# Without it you see Employee object (1), with it you see Yogesh.
+
+
+4. Managers: the interface for DB queries. Default one is objects. A custom manager adds reusable query logic.
+
+python
+class ActiveManager(models.Manager):
+    def get_queryset(self):
+        return super().get_queryset().filter(is_active=True)
+
+class Employee(models.Model):
+    ...
+    objects = models.Manager()      # default
+    active = ActiveManager()        # custom
+python
+Employee.objects.all()   # everyone
+Employee.active.all()    # only active
+
+5. RELATIONSHIPS.
+
+1. ForeignKey (One-to-Many): many rows point to one row.
+class Department(models.Model):
+    name = models.CharField(max_length=100)
+
+class Employee(models.Model):
+    name = models.CharField(max_length=100)
+    department = models.ForeignKey(Department, on_delete=models.CASCADE, related_name="employees")
+# One department has many employees. The FK column (department_id) lives on the "many" side.
+2. OneToOneField (One-to-One): one row points to exactly one row.
+class EmployeeProfile(models.Model):
+    employee = models.OneToOneField(Employee, on_delete=models.CASCADE, related_name="profile")
+    address = models.TextField()
+    phone = models.CharField(max_length=15)
+# One employee has one profile. Good for extending a model (like a custom User profile).
+3. ManyToManyField (Many-to-Many): many rows link to many rows. Django creates a hidden join table.
+class Project(models.Model):
+    title = models.CharField(max_length=100)
+    members = models.ManyToManyField(Employee, related_name="projects")
+
+4. on_delete: what happens to child rows when the parent is deleted.
+
+Option	Behavior
+CASCADE	Delete child rows too
+PROTECT	Block deletion (raises ProtectedError)
+SET_NULL	Set FK to NULL (needs null=True)
+SET_DEFAULT	Set FK to default value
+SET(value)	Set FK to a given value or callable
+DO_NOTHING	Do nothing (can break DB integrity)
+5. related_name: name for the reverse lookup (parent to child).
+
+python
+dept.employees.all()      # with related_name="employees"
+dept.employee_set.all()   # default if not set
+
+
+==> 2.Create() 
+1.Craete()
+    employee1=Employee.objects.create(name="TATA",city="Pune")
+
+2.save()
+    employee2=Employee(name="TATA",chassis_num="MAT565467")
+    employee2.save()
+
+3.get_or_create()
+    employee3,result=Employee.objects.get_or_create(name="TATA",city="Pune")
+
+employees=[Employee(name="TATA",city="Pune"),Employee(name="TECHNOLOGIES",city="Pune")]
+
+4.bulk_create()
+    Employee.objects.bulk_create(employees)
+
+
+==> 3.All Good Friends Eat Vegetables Very Often During Festivals Lunch Evening Coffee Broccoli
+1.all()
+employee1=Employee.objects.all()
+2.get()
+employee2=Employee.objects.get(id=100)
+3.filter()
+employee3=Employee.objects.filter(id=300)
+4.exclude()
+employee4=Employee.objects.exclude(id=3)
+5.values()
+employee5=Employee.objects.values()
+6.values_list()
+employee6=Employee.objects.values_list()
+7.only()
+employee7=Employee.objects.only(id,name,city)
+8.defer()
+employee8 = Employee.objects.defer(
+    "email",
+    "salary"
+)
+9.first()
+employee8=Employee.objects.first()
+10.last()
+employee9=Employee.objects.last()
+11.exists()
+Employee.objects.filter(id=3).exists()
+12.count()
+employee_count = Employee.objects.count()
+13.in_bulk()
+employees = Employee.objects.in_bulk(
+    [3, 8, 10]
+)
+
+==> 4.Update
+1.save()
+employee=Employee.objects.get(id=200)
+employee.name="TATA MOTORS"
+employee.save()
+
+2.update
+employee2=Employee.objects.filter(id=2).update(salary=30000)
+
+3.update_or_create()
+employee, created = Employee.objects.update_or_create(
+    email="test@example.com",
+    defaults={
+        "name": "Test User Updated",
+        "salary": 55000,
+        "age": 31,
+        "status": "active",
+        "department": department,
+    }
+)
+4.bulk_update
+employees = Employee.objects.filter(
+    id__in=[10, 11, 12]
+)
+
+for emp in employees:
+
+    emp.salary = 80000
+
+
+Employee.objects.bulk_update(
+    employees,
+    ["salary"]
+)
+
+5.delete
+employee=Employee.objects.filter(id=3).delete()
+
+6.FORWARD
+class Author(models.Model):
+    name = models.CharField(max_length=100)
+
+class Book(models.Model):
+    author = models.ForeignKey(Author, on_delete=models.CASCADE, related_name="books")
+
+book.author          # forward  (Book → Author)
+author.books.all()   # reverse  (Author → Books)
+
+1. models.ForeignKey(Author, ...)
+Creates a many-to-one relationship. Many books can point to one author. Django adds an author_id column in the Book table that stores the Author's primary key.
+
+2. on_delete=models.CASCADE
+Decides what happens to the books when the linked author is deleted. CASCADE means: delete the author and all their books get deleted too.
+
+7.LOOKUP
+Syntax==> field_name __ lookup_type = value
+
+==> The double underscore __ separates the field from the operation you want to do on it.
+Book.objects.filter(title="Django")        # same as title__exact="Django"
+# Without a lookup, it defaults to exact:
+# Common lookups:
+Book.objects.filter(price__gt=500)            # greater than
+Book.objects.filter(price__lte=500)           # less than or equal
+Book.objects.filter(id__in=[1, 2, 3])         # IN
+Book.objects.filter(title__startswith="Py")   # starts with
+Book.objects.filter(title__iexact="django")   # case-insensitive equal
+Book.objects.filter(author__isnull=True)      # IS NULL
+Book.objects.filter(published__year=2025)     # date part
+
+# Lookups across relationships (where __ does double duty):
+# Each __ moves one step across a relation, and the last part is the lookup.
+# Combining conditions:
+Book.objects.filter(price__gt=100, title__icontains="py")   # AND
+Book.objects.filter(Q(price__gt=100) | Q(title__icontains="py"))   # OR
+Book.objects.exclude(price__gt=100)                          # NOT
+
+8.Q objects 
+let you build complex query conditions in the Django ORM, 
+mainly OR and NOT logic, which plain filter() kwargs can't do (kwargs are always ANDed).
+
+
+example:
+from django.db.models import Q
+
+Book.objects.filter(Q(price__lt=100) | Q(title__icontains="django"))
+
+# NOT
+Book.objects.filter(~Q(author__name="Yogesh"))
+
+#Mix AND + OR (use brackets)
+Book.objects.filter(
+    (Q(price__lt=100) | Q(price__gt=500)) & Q(title__icontains="py")
+)
+# Works with relationship lookups too
+Author.objects.filter(Q(books__title__icontains="django") | Q(name__startswith="Y"))
+
+# Mixing Q with kwargs: the Q objects must come first, kwargs after.
+Book.objects.filter(Q(price__lt=100) | Q(price__gt=500), title__icontains="py")   # OK
+Book.objects.filter(title__icontains="py", Q(price__lt=100))                       # SyntaxError
+Without Q you only get AND (and simple NOT via exclude()). You can't do OR.
+
+# Without Q:
+
+# AND: both conditions must match
+Book.objects.filter(price__lt=100, title__icontains="django")
+# WHERE price < 100 AND title ILIKE '%django%'
+
+# Chaining filter() is also AND
+Book.objects.filter(price__lt=100).filter(title__icontains="django")
+
+# NOT: use exclude()
+Book.objects.exclude(author__name="Yogesh")
+
+9.N+1 Problem SELECT_RELATED
+==> N+1 is a performance problem where the ORM runs one query to fetch a list of objects, and then one extra query for each object to load its related data.
+So for 100 books, instead of 1 or 2 queries, Django runs 101.
+It happens because Django loads related objects lazily.
+I fix it with select_related for forward FK and OneToOne, which uses a JOIN, and prefetch_related for reverse FK and M2M, which uses a separate IN query
+
+==> N+1 is when one query fetches the parent rows and N more queries fetch the related rows one by one. 
+I solve it using select_related and prefetch_related.
+employees = Employee.objects.select_related(
+    'department'
+)
+
+for emp in employees:
+    print(emp.name, emp.department.name)
+
+10.prefetch_related
+Use it for ManyToMany and reverse ForeignKey relationships.
+departments = Department.objects.prefetch_related(
+    'employee_set'
+)
+
+for dept in departments:
+    for emp in dept.employee_set.all():
+        print(emp.name)
+
+
+11.Serializer
+==> Serializer in Django REST Framework converts complex data types such as Model instances and QuerySets 
+    into Python native data types that can be rendered into JSON, XML, etc. It also performs deserialization, validation, creation, and update of model data.
+==> It also performs deserialization, validation, and helps create or update model instances.
+
+create file in app serializer.py
+
+from rest_framework import serializers
+from .models import Employee
+
+class EmployeeSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Employee
+        fields = ["id", "name", "email", "salary"]
+
+    # field-level validation
+    def validate_salary(self, value):
+        if value < 0:
+            raise serializers.ValidationError("Salary cannot be negative")
+        return value
+
+Serializer important Methods:-
+1. Fetch
+    serializer = EmployeeSerializer(Employee.objects.all(), many=True)
+    response = serializer.data
+
+    # single object
+    serializer = EmployeeSerializer(employee)
+    response = serializer.data
+
+2. Add
+    serializer = EmployeeSerializer(data=request.data)
+    serializer.is_valid(raise_exception=True)
+    serializer.save()                      # calls create()
+    response = serializer.data
+
+3. Update
+    employee = Employee.objects.get(id=pk)
+    serializer = EmployeeSerializer(employee, data=request.data)                  # PUT (full)
+    serializer = EmployeeSerializer(employee, data=request.data, partial=True)    # PATCH (partial)
+    serializer.is_valid(raise_exception=True)
+    serializer.save()                      # calls update()
+    response = serializer.data
+
+4. Delete
+    employee = Employee.objects.get(id=pk)
+    employee.delete()                      # no serializer needed
+
+
+
+12.Rest Framework API Creation Ways:-
+1. Function-Based View (@api_view)
+
+from rest_framework.decorators import api_view
+from rest_framework.response import Response
+from rest_framework import status
+from django.shortcuts import get_object_or_404
+
+@api_view(["GET", "POST"])
+def employee_list(request):
+    if request.method == "GET":
+        serializer = EmployeeSerializer(Employee.objects.all(), many=True)
+        return Response(serializer.data)
+
+    serializer = EmployeeSerializer(data=request.data)
+    serializer.is_valid(raise_exception=True)
+    serializer.save()
+    return Response(serializer.data, status=status.HTTP_201_CREATED)
+
+
+@api_view(["GET", "PUT", "DELETE"])
+def employee_detail(request, pk):
+    emp = get_object_or_404(Employee, pk=pk)
+
+    if request.method == "GET":
+        return Response(EmployeeSerializer(emp).data)
+
+    if request.method == "PUT":
+        serializer = EmployeeSerializer(emp, data=request.data)
+        serializer.is_valid(raise_exception=True)
+        serializer.save()
+        return Response(serializer.data)
+
+    emp.delete()
+    return Response(status=status.HTTP_204_NO_CONTENT)
+
+urlpatterns = [
+    path("employees/", employee_list),
+    path("employees/<int:pk>/", employee_detail),
+]
+
+2. Class-Based View (APIView)
+from rest_framework.views import APIView
+
+class EmployeeList(APIView):
+    def get(self, request):
+        serializer = EmployeeSerializer(Employee.objects.all(), many=True)
+        return Response(serializer.data)
+
+    def post(self, request):
+        serializer = EmployeeSerializer(data=request.data)
+        serializer.is_valid(raise_exception=True)
+        serializer.save()
+        return Response(serializer.data, status=201)
+
+
+class EmployeeDetail(APIView):
+    def get(self, request, pk):
+        emp = get_object_or_404(Employee, pk=pk)
+        return Response(EmployeeSerializer(emp).data)
+
+    def put(self, request, pk):
+        emp = get_object_or_404(Employee, pk=pk)
+        serializer = EmployeeSerializer(emp, data=request.data)
+        serializer.is_valid(raise_exception=True)
+        serializer.save()
+        return Response(serializer.data)
+
+    def delete(self, request, pk):
+        get_object_or_404(Employee, pk=pk).delete()
+        return Response(status=204)
+urlpatterns = [
+    path("employees/", EmployeeList.as_view()),
+    path("employees/<int:pk>/", EmployeeDetail.as_view()),
+]
+
+3. GenericAPIView (base only, no mixins)
+from rest_framework import generics
+
+class EmployeeList(generics.GenericAPIView):
+    queryset = Employee.objects.all()
+    serializer_class = EmployeeSerializer
+
+    def get(self, request):
+        serializer = self.get_serializer(self.get_queryset(), many=True)
+        return Response(serializer.data)
+
+    def post(self, request):
+        serializer = self.get_serializer(data=request.data)
+        serializer.is_valid(raise_exception=True)
+        serializer.save()
+        return Response(serializer.data, status=201)
+
+class EmployeeDetail(generics.GenericAPIView):
+    queryset = Employee.objects.all()
+    serializer_class = EmployeeSerializer
+
+    def get(self, request, pk):
+        return Response(self.get_serializer(self.get_object()).data)   # get_object() does 404 for you
+
+    def put(self, request, pk):
+        serializer = self.get_serializer(self.get_object(), data=request.data)
+        serializer.is_valid(raise_exception=True)
+        serializer.save()
+        return Response(serializer.data)
+
+    def delete(self, request, pk):
+        self.get_object().delete()
+        return Response(status=204)
+    
+4. GenericAPIView + Mixins
+from rest_framework import mixins, generics
+
+class EmployeeList(mixins.ListModelMixin,
+                   mixins.CreateModelMixin,
+                   generics.GenericAPIView):
+    queryset = Employee.objects.all()
+    serializer_class = EmployeeSerializer
+
+    def get(self, request, *args, **kwargs):
+        return self.list(request, *args, **kwargs)
+
+    def post(self, request, *args, **kwargs):
+        return self.create(request, *args, **kwargs)
+
+class EmployeeDetail(mixins.RetrieveModelMixin,
+                     mixins.UpdateModelMixin,
+                     mixins.DestroyModelMixin,
+                     generics.GenericAPIView):
+    queryset = Employee.objects.all()
+    serializer_class = EmployeeSerializer
+
+    def get(self, request, *args, **kwargs):
+        return self.retrieve(request, *args, **kwargs)
+
+    def put(self, request, *args, **kwargs):
+        return self.update(request, *args, **kwargs)
+
+    def delete(self, request, *args, **kwargs):
+        return self.destroy(request, *args, **kwargs)
+
+5. Concrete Generic Views
+class EmployeeList(generics.ListCreateAPIView):
+    queryset = Employee.objects.all()
+    serializer_class = EmployeeSerializer
+
+class EmployeeDetail(generics.RetrieveUpdateDestroyAPIView):
+    queryset = Employee.objects.all()
+    serializer_class = EmployeeSerializer
+
+6. ViewSet
+from rest_framework import viewsets
+
+class EmployeeViewSet(viewsets.ViewSet):
+    def list(self, request):
+        return Response(EmployeeSerializer(Employee.objects.all(), many=True).data)
+
+    def create(self, request):
+        serializer = EmployeeSerializer(data=request.data)
+        serializer.is_valid(raise_exception=True)
+        serializer.save()
+        return Response(serializer.data, status=201)
+
+    def retrieve(self, request, pk=None):
+        return Response(EmployeeSerializer(get_object_or_404(Employee, pk=pk)).data)
+
+    def update(self, request, pk=None):
+        serializer = EmployeeSerializer(get_object_or_404(Employee, pk=pk), data=request.data)
+        serializer.is_valid(raise_exception=True)
+        serializer.save()
+        return Response(serializer.data)
+
+    def destroy(self, request, pk=None):
+        get_object_or_404(Employee, pk=pk).delete()
+        return Response(status=204)
+
+from rest_framework.routers import DefaultRouter
+
+router = DefaultRouter()
+router.register("employees", EmployeeViewSet, basename="employee")
+urlpatterns = router.urls
+
+7. GenericViewSet (base, add only the mixins you want)
+class EmployeeViewSet(mixins.ListModelMixin,
+                      mixins.CreateModelMixin,
+                      mixins.RetrieveModelMixin,
+                      viewsets.GenericViewSet):
+    queryset = Employee.objects.all()
+    serializer_class = EmployeeSerializer
+
+router = DefaultRouter()
+router.register("employees", EmployeeViewSet)
+urlpatterns = router.urls
+
+8. ReadOnlyModelViewSet
+class EmployeeViewSet(viewsets.ReadOnlyModelViewSet):
+    queryset = Employee.objects.all()
+    serializer_class = EmployeeSerializer
+
+router.register("employees", EmployeeViewSet)
+
+9. ModelViewSet
+
+class EmployeeViewSet(viewsets.ModelViewSet):
+    queryset = Employee.objects.all()
+    serializer_class = EmployeeSerializer
+router.register("employees", EmployeeViewSet)
+
+13.STATUS CODES:=
+
+2XX==>OK,CAN
+Code	    Name	            When to use
+200	        OK	                Successful GET, PUT, PATCH
+201	        Created	            Resource created by POST
+202	        Accepted	        Queued for async processing
+204	        No Content	        Successful DELETE
+
+
+4XX==>BUFN
+400	        Bad Request	            Invalid input
+401	        Unauthorized	        Missing or invalid credentials
+403	        Forbidden	            Authenticated but not allowed
+404	        Not Found	            Resource doesn't exist
+405	        Method NotAllowed	    Wrong HTTP method
+409	        Conflict	            Duplicate or state conflict
+422	        Unprocessable Content	Validation failed (FastAPI's default)
+429	        Too Many Requests	    Rate limit hit
+
+5XX==>IBSG
+
+500	Internal Server Error	Unhandled exception
+502	Bad Gateway	Invalid response from upstream
+503	Service Unavailable	Server down or overloaded
+504	Gateway Timeout	Upstream too slow
+
+
+14.AGGREGATE VS ANNOTATE:=
+aggregate() = one result for the whole queryset
+annotate() = one result per row
+
+from django.db.models import Avg, Count, Sum
+# Employee(name, salary, dept -> Department, related_name="employees")
+
+# aggregate: returns a dict
+Employee.objects.aggregate(total=Sum("salary"), avg=Avg("salary"))
+# {'total': 300000, 'avg': 60000.0}
+
+# annotate: returns a QuerySet, each object gets an extra field
+depts = Department.objects.annotate(emp_count=Count("employees"))
+for d in depts:
+    print(d.name, d.emp_count)
+# IT 3
+# HR 2
+
+15.F()
+F() = use a field's value directly in the database, without loading it into Python.
+from django.db.models import F
+
+# ❌ Without F: read in Python, then write (race condition)
+emp = Employee.objects.get(id=1)
+emp.salary = emp.salary + 1000
+emp.save()
+
+# ✅ With F: the database does the math
+Employee.objects.filter(id=1).update(salary=F("salary") + 1000)
+# UPDATE employee SET salary = salary + 1000 WHERE id = 1
+
+Other Use Cases
+# Bulk update in one query
+Employee.objects.update(salary=F("salary") * 1.1)
+
+# Compare two fields of the same row
+Employee.objects.filter(bonus__gt=F("salary"))
+
+# Calculated column
+Employee.objects.annotate(total=F("salary") + F("bonus"))
+
+# Sorting with NULLs last
+Employee.objects.order_by(F("bonus").desc(nulls_last=True))
