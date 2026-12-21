@@ -54,3 +54,83 @@ C → current_thread() → Get current thread
 client==>>bcs3r,
 generate presigned url===>cp
 exist==>HEAD
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ORM (still missing)
+
+Model fields, Meta, __str__, managers
+Relationships: ForeignKey, OneToOne, ManyToMany, on_delete, related_name
+Migrations: makemigrations, migrate
+QuerySet basics: filter, exclude, get, order_by, values, values_list, count, exists, distinct, slicing
+F() expressions, aggregate, annotate (Count, Sum, Avg, group by)
+only / defer, indexes
+transaction.atomic
+
+DRF (still missing)
+
+Serializer vs ModelSerializer, nested serializers
+URLs: path, include, DefaultRouter
+Generic views: ListAPIView, CreateAPIView, etc., plus mixins
+ViewSet and ModelViewSet
+Authentication: Session, Token, JWT
+Permissions: IsAuthenticated, custom permissions
+Pagination, filtering (django-filter), search, ordering
+Throttling
+
+Django core
+
+Middleware
+Signals
+Admin
+Settings
+
+Advanced (if you want it)
+
+Caching (Redis)
+Celery
+Testing (APITestCase)

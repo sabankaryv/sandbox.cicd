@@ -204,30 +204,30 @@ print("Main Thread Came to function 4 to complete the execution of function 4")
 print("Programm Execution Completed:")
 
 # # 3.Third Example
-# import time
-# def squares(lst):
-#    print(f"Name Of The Thread to came to complete the execution of the square function:{threading.current_thread().name}")
-#    for i in lst:
-#       print("square({})={}".format(i,i**2))
-#       time.sleep(2)
+import time
+def squares(lst):
+   print(f"Name Of The Thread to came to complete the execution of the square function:{threading.current_thread().name}")
+   for i in lst:
+      print("square({})={}".format(i,i**2))
+      time.sleep(2)
 
-# def cubes(lst):
-#    print(f"Name Of The Thread to came to complete the execution of the cubes function:{threading.current_thread().name}")
-#    for i in lst:
-#       print("cubes ({})={}".format(i,i**3))
-#       time.sleep(2)
+def cubes(lst):
+   print(f"Name Of The Thread to came to complete the execution of the cubes function:{threading.current_thread().name}")
+   for i in lst:
+      print("cubes ({})={}".format(i,i**3))
+      time.sleep(2)
 
-# #Main Programm
-# print("="*50)
-# start_time=time.time()
-# print(start_time)
-# lst1=[1,2,3,4,5]
-# squares(lst1)
-# cubes(lst1)
-# end_time=time.time()
-# end_time=end_time-start_time
-# print(f"Programm Completed in {end_time} time")
-# print("="*50)
+#Main Programm
+print("="*50)
+start_time=time.time()
+print(start_time)
+lst1=[1,2,3,4,5]
+squares(lst1)
+cubes(lst1)
+end_time=time.time()
+end_time=end_time-start_time
+print(f"Programm Completed in {end_time} time")
+print("="*50)
 
 # 4.Fourth Example using threading
 import time
